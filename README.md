@@ -1,11 +1,11 @@
 # 2027 B2B AI & SaaS Pricing, Free-Tier & GEO Readiness Dataset (1,401 Tools)
 
-> **Publisher**: [UseAITools.me Research](https://useaitools.me/) | **Live GEO & `/llms.txt` Auditor**: [useaitools.me/audit](https://useaitools.me/audit/) | **B2B Vendor Console**: [useaitools.me/developers](https://useaitools.me/developers/)
+> **Instant Full Download ($199)**: [**Buy Full 1,401-Tool CSV + JSON on Gumroad**](https://9062378722276.gumroad.com/l/2027-b2b-ai-saas-pricing-benchmark-dataset-1401) | **Enterprise Invoice ($199 / $499)**: [support@useaitools.me](mailto:support@useaitools.me) | **Publisher**: [UseAITools.me Research](https://useaitools.me/)
 
 Structured competitive pricing, free-tier availability, SAML/SSO enterprise gating, and Generative Engine Optimization (`/llms.txt` & AI SearchBot `robots.txt`) dataset covering **1,401 verified B2B AI tools, MCP servers, LLM APIs, and SaaS platforms** for VC market diligence, FinOps procurement benchmarking, and SaaS pricing research.
 
 - **Free Public Evaluation Sample (In This Repo)**: [`b2b_ai_pricing_benchmark_2027_sample100.csv`](./b2b_ai_pricing_benchmark_2027_sample100.csv) (**100 full-schema rows** stratified across all 12 B2B software categories)
-- **Full Commercial Dataset Release (`v2027.Q1`)**: **1,401 verified records** (815 multi-tier pricing matrix teardowns, 1,068 explicit USD rate-card entries) in clean `CSV` + `JSON` formats
+- **Full Commercial Dataset Release (`v2027.Q1`)**: **1,401 verified records** (815 multi-tier pricing matrix teardowns, 1,068 explicit USD rate-card entries) in clean `CSV` + `JSON` formats -> [**Instant Download ($199)**](https://9062378722276.gumroad.com/l/2027-b2b-ai-saas-pricing-benchmark-dataset-1401)
 
 ---
 
@@ -13,10 +13,10 @@ Structured competitive pricing, free-tier availability, SAML/SSO enterprise gati
 
 Built for **Venture Capital research analysts, Enterprise FinOps leads, and B2B SaaS product/pricing teams** who need clean, SQL/Pandas-ready rate cards without scraping 1,000+ JavaScript pricing pages by hand.
 
-| License Tier | Price (USD) | Deliverables & Scope | Settlement Channels |
+| License Tier | Price (USD) | Deliverables & Scope | Checkout & Settlement |
 |---|---:|---|---|
-| **Single-Release Commercial Snapshot** | **$199** | Full **1,401-row** `b2b_ai_pricing_benchmark_2027_full.csv` + `.json` + Data Dictionary for internal VC diligence, FinOps benchmarking, and competitive analysis | Corporate B2B Invoice (US ACH / Wire / Card via Airwallex) or Instant Checkout |
-| **Enterprise Team Quarterly Feed (4 Drops)** | **$499** | Full `v2027.Q1` dataset immediately + **4 quarterly refreshed releases** over 12 months, organization-wide seat license, and priority vendor cohort additions (up to 50 requested domains/quarter) | Corporate B2B Invoice (US ACH / Wire / Card via Airwallex) |
+| **Single-Release Commercial Snapshot** | **$199** | Full **1,401-row** `b2b_ai_pricing_benchmark_2027_full.csv` + `.json` + Data Dictionary for internal VC diligence, FinOps benchmarking, and competitive analysis | [**Buy Instant Download ($199 on Gumroad)**](https://9062378722276.gumroad.com/l/2027-b2b-ai-saas-pricing-benchmark-dataset-1401) or B2B Invoice via [support@useaitools.me](mailto:support@useaitools.me) |
+| **Enterprise Team Quarterly Feed (4 Drops)** | **$499** | Full `v2027.Q1` dataset immediately + **4 quarterly refreshed releases** over 12 months, organization-wide seat license, and priority vendor cohort additions (up to 50 requested domains/quarter) | Corporate B2B Invoice (Airwallex US ACH / Wire / Card) via [support@useaitools.me](mailto:support@useaitools.me) |
 
 ### How to Order via Corporate B2B Invoice (US ACH / International Wire)
 Email **[support@useaitools.me](mailto:support@useaitools.me)** with your company billing details and selected tier (**`$199 Single-Release Snapshot`** or **`$499 Enterprise Quarterly Feed`**). We issue a formal corporate tax invoice via Airwallex (US ACH / Wire / Corporate Card) and deliver the full `CSV` + `JSON` archive upon settlement.
