@@ -1,0 +1,89 @@
+{
+  "name": "b2b-ai-pricing-benchmark-2027-sample",
+  "title": "2027 B2B AI & SaaS Pricing, Free-Tier & GEO Readiness Dataset (100-Row Evaluation Sample of 1401 Tools)",
+  "homepage": "https://useaitools.me/",
+  "version": "2027.1.0",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 (100-Row Evaluation Sample Only)"
+    }
+  ],
+  "resources": [
+    {
+      "name": "b2b_ai_pricing_benchmark_2027_sample100",
+      "path": "b2b_ai_pricing_benchmark_2027_sample100.csv",
+      "format": "csv",
+      "mediatype": "text/csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "tool_slug",
+            "type": "string"
+          },
+          {
+            "name": "tool_name",
+            "type": "string"
+          },
+          {
+            "name": "vendor_domain",
+            "type": "string"
+          },
+          {
+            "name": "category",
+            "type": "string"
+          },
+          {
+            "name": "pricing_model",
+            "type": "string"
+          },
+          {
+            "name": "starting_price",
+            "type": "string"
+          },
+          {
+            "name": "starting_price_usd_monthly",
+            "type": "string"
+          },
+          {
+            "name": "free_tier",
+            "type": "string"
+          },
+          {
+            "name": "documented_tiers_count",
+            "type": "integer"
+          },
+          {
+            "name": "pricing_tiers_summary",
+            "type": "string"
+          },
+          {
+            "name": "enterprise_sso_or_custom_gate",
+            "type": "string"
+          },
+          {
+            "name": "geo_llms_txt_status",
+            "type": "string"
+          },
+          {
+            "name": "ai_searchbot_robots_policy",
+            "type": "string"
+          },
+          {
+            "name": "official_website_url",
+            "type": "string"
+          },
+          {
+            "name": "source_url",
+            "type": "string"
+          },
+          {
+            "name": "last_verified_date",
+            "type": "string"
+          }
+        ]
+      }
+    }
+  ]
+}
